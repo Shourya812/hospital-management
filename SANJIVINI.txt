@@ -1,0 +1,45 @@
+Patient I'd = P001
+Patient Name = Aarav sharma
+Patient Age = 24
+Patient Contact = 9876543210
+Patient Admit date = 25/07/2026
+Patient Discharge date = 30/07/2026
+Patient Admit cause = High Fever
+Patient Room number = 101
+
+Patient I'd = P002
+Patient Name = Riya Verma
+Patient Age = 32
+Patient Contact = 7788554521
+Patient Admit date = 26/07/2026
+Patient Discharge date = 02/08/2026
+Patient Admit cause = Fracture
+Patient Room number = 102
+
+Patient I'd = P003
+Patient Name = Kabir Mehta
+Patient Age = 45
+Patient Contact = 8765432109
+Patient Admit date = 27/07/2026
+Patient Discharge date = 05/08/2026
+Patient Admit cause = Food Poisoning
+Patient Room number = 104
+
+Patient I'd = P004
+Patient Name = Ananya Singh
+Patient Age = 19
+Patient Contact = 9988776655
+Patient Admit date = 28/07/2026
+Patient Discharge date = 31/07/2026
+Patient Admit cause = Heart Attack
+Patient Room number = 104
+
+Patient I'd = P005
+Patient Name = Vihaan Patel
+Patient Age = 56
+Patient Contact = 9090909090
+Patient Admit date = 29/07/2026
+Patient Discharge date = 08/08/2026
+Patient Admit cause = Diarrhea
+Patient Room number = 105
+
